@@ -1,0 +1,113 @@
+
+
+/* ESTILOS GENERALES */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f0f4f8;
+    color: #333333;
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+/* TÍTULO PRINCIPAL */
+h1 {
+    background-color: #12345a;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin: -20px -20px 25px -20px;
+    font-size: 36px;
+    letter-spacing: 2px;
+}
+
+/* TÍTULOS SECUNDARIOS */
+h2 {
+    color: #12345a;
+    border-bottom: 3px solid #ff8c00;
+    padding-bottom: 8px;
+}
+
+h3 {
+    color: #12345a;
+    margin-top: 30px;
+}
+
+/* IMÁGENES */
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* CABECERA Y NAVEGACIÓN */
+header {
+    background-color: white;
+    padding: 15px 25px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+nav ul {
+    padding-left: 25px;
+}
+
+nav li {
+    margin: 8px 0;
+}
+
+/* ENLACES */
+a {
+    color: #e87500;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #12345a;
+    text-decoration: underline;
+}
+
+/* LISTAS */
+ul, ol {
+    padding-left: 30px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+/* SECCIONES */
+section {
+    background-color: white;
+    padding: 20px;
+    margin: 25px 0;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* PÁRRAFOS */
+p {
+    text-align: justify;
+    font-size: 16px;
+}
+
+/* DISEÑO PARA MÓVILES */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 25px;
+        margin: -10px -10px 20px -10px;
+    }
+
+    section {
+        padding: 15px;
+    }
+}
+
